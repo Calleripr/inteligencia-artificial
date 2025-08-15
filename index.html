@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Você decide o futuro da IA</title>
+</head>
+<body>
+    <div class="caixa-principal">
+        <h1>Você decide o futuro do IA</h1>
+        <div class="caixa-perguntas">
+            O que uma pessoa pode achar positivo sobre o uso de robôs domésticos?
+        </div>
+        <div class="caixa-alternativas">
+            <button>Podem aumentar a praticidade e o conforto no dia a dia, tornando a rotina mais fácil.</button>
+        </div>Eles ajudam a economizar tempo realizando tarefas como limpar a casa ou cozinhar</button>
+            <button>
+        <div class="caixa-resultado">Parece que seu tempo é muito precioso! Você valoriza como os robôs domésticos podem liberar sua rotina, cuidando das tarefas repetitivas para que você possa focar no que realmente importa. Isso mostra que você busca praticidade e eficiência no dia a dia, aproveitando melhor suas horas para lazer, trabalho ou descanso.
+            <p class="texto-resultado">Você valoriza muito o conforto e a facilidade que a tecnologia pode trazer para sua vida! Para você, robôs domésticos são aliados que tornam as tarefas mais simples, ajudando a criar um ambiente mais prático e agradável. Isso mostra que você busca soluções que melhorem seu bem-estar e otimizem a rotina, deixando seu dia a dia mais leve.
+               
+            </p>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
+style.css
+
+:root{
+    --cor-fundo: #01080E;
+    --cor-principal: #0B0D20 ;
+    --cor-secundaria: #212333;
+    --cor-destaque: #2BDEFD;
+    --cor-texto: #D7F9FF;
+}
+
+body{
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.caixa-principal{
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+}
+
+h1{
+    color: var(--cor-destaque);
+}
+
+button{
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+}
